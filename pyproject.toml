@@ -1,0 +1,4 @@
+[project]
+name = "mibos"
+version = "0.1.0"
+description = "mibos - display quote for email addresses and headers, in Python"
