@@ -98,3 +98,11 @@ Output is ordered and reproducible. Flags only, no config file. Ambiguity is rep
 ## History
 
 - v0.1.0: initial tagged release.
+
+## Docs files
+
+- https://raw.githubusercontent.com/gomyx/mibos/main/docs/lefus.md
+- https://raw.githubusercontent.com/gomyx/mibos/main/docs/lotim.md
+- https://raw.githubusercontent.com/fehoz/ceqap/main/docs/bilam.md
+- https://raw.githubusercontent.com/fehoz/cojoz/main/docs/fosuk.md
+- https://raw.githubusercontent.com/fehoz/vajaw/main/docs/fefil.md
